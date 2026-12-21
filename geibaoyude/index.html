@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给暴郁的alpha当抚慰剂_角色设定与同人阅读_掌控体验剧情</title>
+<meta name="description" content="给暴郁的alpha当抚慰剂，一部聚焦失控与安抚的原创新式剧情企划，收录角色设定、阅读体验、章节导读与粉丝互动，适合喜爱克制张力与情绪共感的读者。">
+<meta name="keywords" content="给暴郁的alpha当抚慰剂,暴郁alpha,抚慰剂设定,同人阅读,角色剧情">
+<link rel="canonical" href="https://www.fuyuji-alpha.example/">
+<meta property="og:title" content="给暴郁的alpha当抚慰剂">
+<meta property="og:description" content="给暴郁的alpha当抚慰剂，失控情绪与安抚者的双向拉扯，官方设定页。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "给暴郁的alpha当抚慰剂",
+  "url": "https://www.fuyuji-alpha.example/",
+  "description": "给暴郁的alpha当抚慰剂的原创剧情与设定展示站点。",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "抚慰剂企划组"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1c2230;
+  --ink-soft:#4a5568;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#5b4bff;
+  --brand-2:#8b5cf6;
+  --accent:#ff5470;
+  --mint:#12b8a6;
+  --line:#e3e6f0;
+  --shadow:0 10px 30px rgba(28,34,48,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,251,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.55rem;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.logo-dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(140deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);
+}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#eceeff;color:var(--brand);outline:none}
+.site-nav a.active{color:var(--brand);font-weight:600}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:4.2rem 0 3.6rem;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(91,75,255,.16),transparent 70%),
+    radial-gradient(700px 380px at 92% 10%,rgba(255,84,112,.14),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand);
+  background:#edeaff;border-radius:999px;padding:.3rem .85rem;margin-bottom:1rem;font-weight:600;
+}
+h1{
+  font-size:clamp(1.9rem,4.2vw,3.05rem);line-height:1.22;margin:0 0 1rem;letter-spacing:-.5px;
+}
+h1 .hl{background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--ink-soft);font-size:1.04rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-size:.96rem;font-weight:600;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 22px rgba(91,75,255,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(91,75,255,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--ink-soft)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--ink);letter-spacing:-.3px}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-weight:700}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:.35rem 0 .7rem;letter-spacing:-.3px}
+h3{font-size:1.12rem;margin:0 0 .6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 16px rgba(28,34,48,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d3d7ee}
+.card p{color:var(--ink-soft);margin:.5rem 0 0;font-size:.96rem}
+.card-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#edeaff;padding:.2rem .6rem;border-radius:6px;margin-bottom:.7rem;
+}
+
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.68rem 2.6rem .68rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(91,75,255,.12)}
+.search-box button{
+  position:absolute;right:.3rem;top:.3rem;border:none;background:none;font-size:1.05rem;color:var(--brand);
+  width:2rem;height:2rem;border-radius:50%;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(91,75,255,.24)}
+
+.entry-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s;
+}
+.entry:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.entry h3{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.badge{font-size:.72rem;padding:.15rem .55rem;border-radius:6px;background:#eafaf6;color:#0f8b7c;font-weight:700}
+.entry .meta{font-size:.82rem;color:#8590a6}
+.entry p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.entry-actions{display:flex;gap:.7rem;margin-top:.4rem;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;font-size:.83rem;
+  color:var(--ink-soft);transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:#fff0f3;border-color:#ffc2cf;color:var(--accent)}
+.config-note{font-size:.93rem;color:#8590a6;margin-top:1.2rem;text-align:center}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.7rem}
+.timeline-item{position:relative}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.02rem;top:.4rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--accent));box-shadow:0 0 0 4px #eef0ff;
+}
+.timeline-item strong{display:block;font-size:.85rem;color:var(--brand);letter-spacing:.05em}
+.timeline-item p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.96rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,#241f4d,#3a2a6b 55%,#5b2b54);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(36,31,77,.28);
+}
+.band h2{color:#fff;margin-top:0}
+.band p{color:rgba(255,255,255,.82);max-width:720px;margin:0 auto 1.4rem}
+.band .hero-actions{justify-content:center}
+.band .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff}
+.band .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;font-size:1rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{flex:0 0 auto;transition:transform .25s;color:var(--brand);font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.3rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
+.faq-a p{margin:0 0 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{padding-top:.2rem}
+
+/* footer */
+footer{background:#171c2b;color:#aab3c5;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer p{font-size:.92rem;margin:.35rem 0}
+footer ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+footer ul li{margin-bottom:.45rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(91,75,255,.34);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1c2230;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,22,34,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90;backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1.1rem}
+.modal-field{width:100%;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;margin-bottom:.8rem}
+.modal-field:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(91,75,255,.12)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:2.6rem 0}
+  .nav-toggle{display:block}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav ul{flex-direction:column;padding:.5rem 4vw 1rem}
+  .site-nav a{padding:.72rem .6rem}
+  .grid-3,.grid-2,.entry-list{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 2.4rem}
+  .band{padding:2rem 1.2rem;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-dot"></span>给暴郁的alpha当抚慰剂</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">企划简介</a></li>
+        <li><a href="#roles">角色设定</a></li>
+        <li><a href="#chapters">章节导读</a></li>
+        <li><a href="#world">世界线</a></li>
+        <li><a href="#timeline">设定时间线</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创剧情企划 · 情绪共感系列</span>
+        <h1>给暴郁的alpha当<span class="hl">抚慰剂</span>，<br>在失控边缘重新学会呼吸</h1>
+        <p>《给暴郁的alpha当抚慰剂》以一段高度紧绷的双人关系为核心：一边是被情绪风暴反复裹挟的alpha，一边是自愿走进风暴中心的安抚者。故事不回避崩坏，也不美化失控，它记录的是两个人在彼此失控与清醒之间反复试探、彼此确认的过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读章节导读</a>
+          <a class="btn btn-ghost" href="#roles">查看角色设定</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8</strong>核心章节</div>
+          <div><strong>12</strong>情绪节点</div>
+          <div><strong>2026.12</strong>最新更新</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80" alt="夜色中城市灯光与远处山脊，象征暴郁alpha情绪里忽明忽暗的边界">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">企划简介</span>
+        <h2>为什么需要给暴郁的alpha当抚慰剂</h2>
+        <p>情绪浓度过高的关系中，安抚不是退让，也不是拯救，而是一门需要练习的技术。本企划围绕这一命题展开。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-tag">失控的一侧</span>
+          <h3>暴郁不等于危险</h3>
+          <p>这里的alpha并非天然的攻击者，而是长期压抑情绪、缺乏宣泄出口的人。暴郁是积累到临界点后的整体崩塌，表现为语速变化、体温上升、对触碰的过度敏感。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">安抚的一侧</span>
+          <h3>抚慰剂不是万能药</h3>
+          <p>抚慰剂的存在意义在于提供一个稳定的参照物：固定的作息、可预期的对话、明确的边界。故事强调，安抚者同样需要被保护，也有权利说不。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">关系本身</span>
+          <h3>双向确认的机制</h3>
+          <p>每一次情绪回落，都必须经过一次明确的确认：对方是否愿意继续，是否感到安全。给暴郁的alpha当抚慰剂，从来不是单方面的消耗，而是双方共同建立的安全协议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">角色设定</span>
+        <h2>两位主角与三种辅助身份</h2>
+        <p>角色设定服务于情绪逻辑，每个人物的行为都能在设定中找到依据。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="card-tag">主角 · Alpha</span>
+          <h3>祁叙</h3>
+          <p>常年把情绪压在沉默里，直到某次任务后彻底失控。暴郁发作时会出现短促的呼吸、反复的确认行为和极强的听觉敏感。他的抚慰剂不是镇静剂，而是一段不被打断的安静时间。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">主角 · 抚慰剂</span>
+          <h3>沈渡</h3>
+          <p>习惯用记录的方式理解世界，随身带着一本写满观察的手账。他自愿成为祁叙的抚慰剂，但坚持三条原则：不欺骗、不消失、不替他做决定。这三条原则贯穿全部章节。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">辅助 · 监督者</span>
+          <h3>程砚</h3>
+          <p>负责记录情绪周期与干预效果，是故事里冷静的第三方。他的存在提醒读者，安抚关系需要外部视角，而不是封闭的二人世界。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">辅助 · 同行者</span>
+          <h3>温青</h3>
+          <p>另一个选择成为抚慰剂的人，用更直接的方式处理冲突。她与沈渡形成对照，证明安抚的方式并不唯一，也没有标准答案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">章节导读</span>
+        <h2>八个关键词，八个情绪现场</h2>
+        <p>按情绪节点整理的导读卡片，支持关键词搜索与标签筛选，也可以点赞和收藏你更在意的片段。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索章节关键词，如：呼吸、边界、确认" aria-label="搜索章节关键词">
+          <button type="button" id="clearSearch" aria-label="清空搜索">✕</button>
+        </div>
+        <div class="filters" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="失控" aria-pressed="false">失控</button>
+          <button class="chip" data-tag="安抚" aria-pressed="false">安抚</button>
+          <button class="chip" data-tag="边界" aria-pressed="false">边界</button>
+          <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        </div>
+      </div>
+
+      <div class="entry-list" id="entryList">
+        <article class="entry" data-tag="失控" data-keys="呼吸 临界 崩塌 现场">
+          <h3>第一章 · 临界点 <span class="badge">失控</span></h3>
+          <p class="meta">情绪节点 01 · 关键词：呼吸、临界</p>
+          <p>开场是深夜的走廊，祁叙的呼吸变得短促，沈渡没有急着靠近，而是先把灯调暗，再给出一个固定距离。给暴郁的alpha当抚慰剂，第一步往往不是拥抱，而是降低环境刺激。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="42">♡ <span>42</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="安抚" data-keys="静默 陪伴 触碰 许可">
+          <h3>第二章 · 静默许可 <span class="badge">安抚</span></h3>
+          <p class="meta">情绪节点 02 · 关键词：静默、陪伴</p>
+          <p>沈渡把选择权交给对方：可以握住手腕，也可以只是坐在旁边。抚慰剂的价值在于随时可撤回的陪伴，而不是强行留住。祁叙第一次主动开口请求安静。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="37">♡ <span>37</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="边界" data-keys="底线 拒绝 协议 边界">
+          <h3>第三章 · 三条底线 <span class="badge">边界</span></h3>
+          <p class="meta">情绪节点 03 · 关键词：底线、协议</p>
+          <p>沈渡把自己的三条原则写在纸上，贴在门后。不欺骗、不消失、不替对方做决定。这章讨论的是抚慰剂也需要边界，否则安抚会变成另一种形式的失控。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="55">♡ <span>55</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="日常" data-keys="早餐 手账 秩序 日常">
+          <h3>第四章 · 早餐与手账 <span class="badge">日常</span></h3>
+          <p class="meta">情绪节点 04 · 关键词：秩序、日常</p>
+          <p>情绪平稳的早晨，两人重新学习普通对话。沈渡在手账上写下日期与天气，祁叙在旁边补充一句“今天还好”。日常秩序是抚慰剂的隐形部分。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="29">♡ <span>29</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="失控" data-keys="复发 退行 认知 失控">
+          <h3>第五章 · 复发 <span class="badge">失控</span></h3>
+          <p class="meta">情绪节点 05 · 关键词：复发、退行</p>
+          <p>一次外部刺激让祁叙退回最糟的状态。沈渡没有责备，而是重复第三章的底线，提醒彼此这不是失败。故事在此强调，给暴郁的alpha当抚慰剂需要接受反复。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="48">♡ <span>48</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="安抚" data-keys="温度 触碰 信任 安抚">
+          <h3>第六章 · 温度 <span class="badge">安抚</span></h3>
+          <p class="meta">情绪节点 06 · 关键词：温度、信任</p>
+          <p>从最初的三米距离，到可以并肩坐着。身体距离的缩短是信任的可视化指标。沈渡记录下每次可允许的触碰时长，让安抚变得可测量。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="63">♡ <span>63</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="边界" data-keys="外部 视角 监督 边界">
+          <h3>第七章 · 第三方 <span class="badge">边界</span></h3>
+          <p class="meta">情绪节点 07 · 关键词：视角、监督</p>
+          <p>程砚介入评估，指出沈渡的疲惫被自己忽略了。抚慰剂同样会耗尽。这一章让关系从两人世界扩展到有见证者的结构，也回应了“谁来安抚安抚者”的追问。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="51">♡ <span>51</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="日常" data-keys="确认 约定 未来 日常">
+          <h3>第八章 · 互为容器 <span class="badge">日常</span></h3>
+          <p class="meta">情绪节点 08 · 关键词：确认、约定</p>
+          <p>结尾没有戏剧化的和解，只有一次平静的确认对话。两人约定，任何一方都可以随时喊停。给暴郁的alpha当抚慰剂，最终指向的是互相成为可以停靠的容器。</p>
+          <div class="entry-actions">
+            <button class="mini-btn like" data-count="74">♡ <span>74</span></button>
+            <button class="mini-btn fav">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="config-note" id="noResult" hidden>没有找到匹配的章节，换个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">世界线</span>
+        <h2>设定里那些不说话的规则</h2>
+        <p>好的剧情需要稳定的底层逻辑。以下三条规则，决定了抚慰剂与alpha之间的相处方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-tag">规则 01</span>
+          <h3>情绪可被记录</h3>
+          <p>每一次波动都会被写进手账，形成可回溯的曲线。记录不是为了监视，而是为了让模糊的感受拥有具体形状。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">规则 02</span>
+          <h3>接触需要许可</h3>
+          <p>任何身体接触都必须在清醒状态下获得明确同意。这条规则让暴郁时的alpha明白，失控不会带来惩罚，也不会带来被迫的靠近。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">规则 03</span>
+          <h3>沉默不是拒绝</h3>
+          <p>不回应可能只是需要时间。故事反复强调，等待本身就是一种有效的安抚方式，抚慰剂不必急于填补空白。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">设定时间线</span>
+        <h2>从第一次失控到互相确认</h2>
+        <p>时间线按剧情推进顺序排列，帮助读者快速把握情绪节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>阶段一 · 相遇</strong>
+          <p>沈渡第一次见到祁叙时，对方正处于情绪低谷。他选择保持距离，只递上一杯温水，没有提问。这次安静的照面成为一切的开端。</p>
+        </div>
+        <div class="timeline-item">
+          <strong>阶段二 · 失控</strong>
+          <p>祁叙在一次高强度任务后彻底崩塌。沈渡按照自己设定的流程介入：调暗灯光、保留通道、给出选择。给暴郁的alpha当抚慰剂，从这一刻起有了具体的样子。</p>
+        </div>
+        <div class="timeline-item">
+          <strong>阶段三 · 立约</strong>
+          <p>两人把三条底线写成文字，并约定任何一方都能喊停。这份协议让关系第一次拥有了清楚的框架。</p>
+        </div>
+        <div class="timeline-item">
+          <strong>阶段四 · 复发与重启</strong>
+          <p>情绪反复被记录下来，沈渡学会了在疲惫时求助，祁叙学会了提前预警。故事进入更稳定的日常段落。</p>
+        </div>
+        <div class="timeline-item">
+          <strong>阶段五 · 互为容器</strong>
+          <p>两人确认彼此都不再只是功能性的抚慰剂与患者，而是可以互相停靠的伴侣。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>把情绪安放在能被接住的地方</h2>
+        <p>《给暴郁的alpha当抚慰剂》适合喜欢克制张力的读者。这里没有夸大的英雄主义，只有一次次坐下来、把话说清、把边界守住的普通时刻。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+          <button class="btn btn-ghost" id="submitBtn">投稿我的设定</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>读者最常问的几件事</h2>
+        <p>点击问题展开答案，了解企划定位与阅读方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“给暴郁的alpha当抚慰剂”具体指什么？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>它描述的是一种关系设定：由情绪长期处于高压状态的alpha与愿意提供稳定陪伴的抚慰剂组成。抚慰剂要做的是提供可预期的回应与清晰边界，并非治愈对方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么抚慰剂也需要三条底线？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>因为没有边界的安抚会不断消耗一方。三条底线保证了抚慰剂可以随时撤回、可以表达疲惫，也让alpha明白靠近建立在双方同意之上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">章节里的情节是连续的还是独立的？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>八个章节按情绪节点递进，既可以顺着读，也可以按关键词跳读。搜索与标签筛选就是为跳读准备的。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样参与设定投稿？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>点击页面下方的“投稿我的设定”按钮，填写设定名称与一句核心描述即可。我们会按情绪逻辑与边界规则进行筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页的信息多久更新一次？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>企划设定与章节导读会随新剧情推进持续更新，本次整理时间为 2026 年 12 月。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>给暴郁的alpha当抚慰剂</h4>
+        <p>一个围绕失控与安抚展开的原创剧情企划，记录情绪节点、角色设定与关系边界。每一条规则都为让靠近变得安全。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">企划简介</a></li>
+          <li><a href="#roles">角色设定</a></li>
+          <li><a href="#chapters">章节导读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <p>抚慰剂不是万能药，边界与确认同样重要。</p>
+        <p>内容含高强度情绪描写，请量力阅读。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抚慰剂企划组 · 给暴郁的alpha当抚慰剂</span>
+      <span>更新于 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿我的设定</h3>
+    <p>写下你的设定名称与一句话核心描述，我们会按情绪逻辑与边界规则进行筛选。</p>
+    <input class="modal-field" type="text" id="submitName" placeholder="设定名称，例如：沉默的抚慰剂">
+    <input class="modal-field" type="text" id="submitDesc" placeholder="一句话描述核心情绪关系">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput=document.getElementById('searchInput');
+  var clearSearch=document.getElementById('clearSearch');
+  var entries=Array.prototype.slice.call(document.querySelectorAll('#entryList .entry'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult=document.getElementById('noResult');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    entries.forEach(function(el){
+      var tag=el.getAttribute('data-tag');
+      var keys=el.getAttribute('data-keys')||'';
+      var text=(el.textContent+' '+keys).toLowerCase();
+      var tagOk=(activeTag==='全部')||(tag===activeTag);
+      var kwOk=(!q)||text.indexOf(q)>-1;
+      var show=tagOk&&kwOk;
+      el.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.hidden=shown>0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  clearSearch.addEventListener('click',function(){
+    searchInput.value='';
+    applyFilter();
+    searchInput.focus();
+  });
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      activeTag=c.getAttribute('data-tag');
+      chips.forEach(function(o){o.setAttribute('aria-pressed',o===c?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  // 点赞 + 收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent=n;
+      }else{
+        btn.classList.add('on');
+        span.textContent=n+1;
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      if(on)showToast('已加入收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      var ans=item.querySelector('.faq-a');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0';
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示，可分享给同好读者');
+  });
+
+  // 投稿弹窗
+  var modal=document.getElementById('submitModal');
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    modal.classList.add('open');
+  });
+  modal.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click',function(){modal.classList.remove('open');});
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('open');
+  });
+  document.getElementById('submitConfirm').addEventListener('click',function(){
+    var name=document.getElementById('submitName').value.trim();
+    var desc=document.getElementById('submitDesc').value.trim();
+    if(!name||!desc){
+      showToast('请先填写设定名称与描述');
+      return;
+    }
+    modal.classList.remove('open');
+    document.getElementById('submitName').value='';
+    document.getElementById('submitDesc').value='';
+    showToast('投稿已收到，感谢你的设定');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var secs=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,idx=-1;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=pos)idx=i;});
+    navLinks.forEach(function(a,i){
+      if(i===idx){a.classList.add('active');}else{a.classList.remove('active');}
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>

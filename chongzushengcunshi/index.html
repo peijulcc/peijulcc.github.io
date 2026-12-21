@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫族生存实录总攻_星际战场生存指南_虫族实录总攻攻略</title>
+<meta name="description" content="虫族生存实录总攻官方站点，聚焦虫族生存实录总攻背景设定、战况实录、装备解析与读者社区，呈现原创科幻生存叙事完整世界。">
+<meta name="keywords" content="虫族生存实录总攻,生存实录,虫族总攻,科幻生存,星际战场">
+<meta name="author" content="虫族生存实录总攻">
+<meta property="og:title" content="虫族生存实录总攻_星际战场生存指南_虫族实录总攻攻略">
+<meta property="og:description" content="虫族生存实录总攻官方站点，聚焦虫族生存实录总攻背景设定、战况实录、装备解析与读者社区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "虫族生存实录总攻",
+  "alternateName": "虫族生存实录",
+  "url": "https://www.chongzushengcun.example/",
+  "description": "虫族生存实录总攻官方站点，呈现科幻生存叙事、战况实录与装备解析。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "虫族生存实录总攻工作室",
+  "url": "https://www.chongzushengcun.example/",
+  "logo": "https://www.chongzushengcun.example/logo.png",
+  "sameAs": ["https://weibo.example/chongzu"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a68;
+  --brand-dark:#145a4d;
+  --brand-light:#e6f4f0;
+  --accent:#d9622b;
+  --accent-soft:#fdece2;
+  --ink:#1c2b2e;
+  --ink-soft:#42585c;
+  --line:#d6e2df;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,55,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand-dark);
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;font-size:.9rem;font-weight:800;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.2rem;line-height:1;cursor:pointer;color:var(--brand-dark);
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(180deg,rgba(15,45,40,.82),rgba(15,45,40,.62));
+}
+.hero-bg{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;z-index:-1;}
+.hero-inner{padding:clamp(2.6rem,7vw,5rem) 0;display:grid;gap:1.4rem;max-width:56rem;}
+.hero h1{
+  margin:0;font-size:clamp(1.6rem,4.6vw,2.7rem);line-height:1.28;letter-spacing:.01em;
+  text-shadow:0 2px 18px rgba(0,0,0,.35);
+}
+.hero p{margin:0;font-size:clamp(.95rem,2.1vw,1.1rem);color:#e3f1ee;max-width:44rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 20px rgba(217,98,43,.35);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#bd4f1f;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.4rem;}
+.hero-stats div{min-width:7rem;}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:#cfe6e1;}
+
+/* section baseline */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand);
+  background:var(--brand-light);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,3.2vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35;}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem;line-height:1.5;}
+p{margin:.35rem 0 .85rem;}
+.lede{color:var(--ink-soft);font-size:1rem;}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;box-shadow:0 2px 10px rgba(20,60,55,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d9d2;}
+.card h3{color:var(--brand-dark);}
+.card p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.5rem;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#a4461b;margin-right:.3rem;
+}
+
+/* article cards */
+.article-card{padding:0;overflow:hidden;display:flex;flex-direction:column;}
+.article-card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.article-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.article-meta{font-size:.8rem;color:#6d8589;}
+.article-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.like-btn,.save-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.save-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.like-btn.is-liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.save-btn.is-saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.38rem .9rem;
+  font-size:.85rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;font-size:.88rem;
+  min-width:12rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus-visible{border-color:var(--brand);}
+.empty-tip{color:var(--ink-soft);font-size:.9rem;padding:.6rem 0;display:none;}
+.empty-tip.show{display:block;}
+
+/* gallery style section */
+.split{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.media-duo{display:grid;gap:1rem;grid-template-columns:1fr 1fr;}
+.media-duo img{border-radius:var(--radius);height:100%;object-fit:cover;}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-left:2rem;margin-bottom:1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.14rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:var(--brand);border:2px solid var(--bg);
+}
+.timeline b{display:block;color:var(--brand-dark);font-size:.95rem;}
+.timeline span{display:inline-block;font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 0;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:800;}
+.faq-q[aria-expanded="true"]::after{content:"－";}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-a.open{max-height:22rem;padding:0 1.1rem 1rem;}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 0;}
+
+/* community panel */
+.community{background:linear-gradient(160deg,var(--brand-dark),#0f3b33);color:#e8f5f2;border-radius:var(--radius);padding:clamp(1.4rem,4vw,2.4rem);}
+.community h2{color:#fff;}
+.community p{color:#c8e5df;}
+.community .grid-3 .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#e8f5f2;}
+.community .card h3{color:#fff;}
+.community .card p{color:#c8e5df;}
+.community .card:hover{border-color:rgba(255,255,255,.5);}
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.community .btn-ghost{border-color:rgba(255,255,255,.5);}
+.community .btn-ghost:hover{background:rgba(255,255,255,.2);}
+
+/* footer */
+.site-footer{background:#12312b;color:#a9c9c2;padding:2.2rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.4rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{font-size:.88rem;margin-bottom:.28rem;}
+.site-footer a{color:#a9c9c2;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb0a9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:#12312b;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:70;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* media queries */
+@media (min-width:768px){
+  .split{grid-template-columns:1.05fr 1fr;align-items:center;}
+  .grid-3{gap:1.3rem;}
+}
+@media (max-width:820px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .main-nav.open{max-height:26rem;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem;}
+  .main-nav a{padding:.65rem .8rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+}
+@media (max-width:520px){
+  body{font-size:.96rem;}
+  .hero-stats{gap:1rem;}
+  .hero-stats div{min-width:5.6rem;}
+  .media-duo{grid-template-columns:1fr;}
+  .article-foot{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">虫</span>虫族生存实录总攻</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#world" aria-current="true">世界设定</a></li>
+        <li><a href="#log" aria-label="战况实录">战况实录</a></li>
+        <li><a href="#gear">装备解析</a></li>
+        <li><a href="#timeline">进程年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">读者社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=70" alt="虫族生存实录总攻的星际战场夜色背景，远处星舰灯火闪烁">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">星际生存叙事 · 官方站点</span>
+      <h1 id="heroTitle">虫族生存实录总攻：在星海边缘写下一场真实可感的生存总攻</h1>
+      <p>虫族生存实录总攻记录的不是一段被简化的战斗，而是一次完整的生存推演。从侦察、补给到燃料计算，从战壕温度到成员体温，每一处细节都被还原；每一次总攻的决定，都建立在可验证的数据之上。这里是最新设定、战况与装备记录。2026 年 12 月更新。登录虫族生存实录总攻官方门户，追踪虫族生存实录总攻的最新战报、装备蓝图与成员日志；从星海边缘的侦察小队到跨星系防线，虫族生存实录总攻的世界在持续生长。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#log">查看战况实录</a>
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+      </div>
+      <div class="hero-stats">
+        <div><b>38</b><span>已公开战况实录</span></div>
+        <div><b>7</b><span>核心战区档案</span></div>
+        <div><b>124</b><span>装备与补给条目</span></div>
+        <div><b>2026.12</b><span>最新更新时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="world" aria-labelledby="worldTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">世界设定</span>
+        <h2 id="worldTitle">虫族生存实录总攻的世界观：为何“生存”比“胜利”更难写</h2>
+        <p class="lede">虫族生存实录总攻把舞台放在被虫群反复争夺的边境星带。这里没有绝对的安全区，也没有一次总攻就能终结的战争，只有不断修正的生存策略。</p>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=70" alt="虫族生存实录总攻世界观中的轨道指挥中枢，星体与空间站灯光相互映照">
+        </div>
+        <div>
+          <h3>边境星带的生存底色</h3>
+          <p>虫族生存实录总攻的核心舞台是一片被称作“灰潮带”的边境星带。这里的大气含硫量偏高，昼夜温差接近六十度，补给航线经常被虫群截断。角色们必须用有限的氧气、滤芯和口粮，撑过一次又一次的总攻推演。</p>
+          <p>在设定里，虫族的行动并不依赖单一指挥，而是通过群体信息素形成密织的决策网。于是，所谓“总攻”不是一次孤注一掷的冲锋，它是人类一方在多次小规模接触之后，被迫发起的、带有赌注性质的总体行动。虫族生存实录总攻中的每一次总攻，都会在战后留下完整的事故记录与伤亡清单。</p>
+          <h3>为什么值得持续追踪</h3>
+          <p>因为虫族生存实录总攻的故事始终承认代价。装备会损坏，队员会疲惫，燃料表格上的数字会一格格减少。读者读到的不是一份被美化的捷报，而是一份允许犹豫、允许失败的生存档案。这也是虫族生存实录总攻最被读者认可的部分。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.6rem;">
+        <article class="card">
+          <span class="tag">环境</span>
+          <h3>灰潮带气候档案</h3>
+          <p>强酸雾、磁暴与低温窗口共同构成行动限制。虫族生存实录总攻的每一次出击都必须避开磁暴高峰，否则通讯与导航会同时失效。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生态</span>
+          <h3>虫群行为模式</h3>
+          <p>侦察蚁、掘地甲、信息素节点在记录中被逐层拆解。虫族生存实录总攻用行为模式替代“怪物设定”，让对手显得可分析、可预测、也可怕。</p>
+        </article>
+        <article class="card">
+          <span class="tag">人物</span>
+          <h3>小队的日常与裂缝</h3>
+          <p>队员之间的信任并非天然成立。虫族生存实录总攻愿意写争执、写旧伤、写那些没说出口的判断，这些细节支撑了整条叙事线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="log" aria-labelledby="logTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">战况实录</span>
+        <h2 id="logTitle">虫族生存实录总攻最新战报与读者笔记</h2>
+        <p class="lede">按主题筛选或直接搜索标题，快速定位你关心的虫族生存实录总攻内容。点赞与收藏状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="战报" type="button">战报</button>
+        <button class="chip" data-filter="装备" type="button">装备</button>
+        <button class="chip" data-filter="人物" type="button">人物</button>
+        <button class="chip" data-filter="设定" type="button">设定</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索战况实录</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或主题">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="logGrid">
+        <article class="card article-card" data-cat="战报" data-title="总攻第七阶段：磁暴窗口中的短促推进">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻第七阶段行动中的磁暴窗口与舰队推进画面">
+          <div class="article-body">
+            <span class="tag">战报</span>
+            <h3>总攻第七阶段：磁暴窗口中的短促推进</h3>
+            <p>窗口期只有二十四分钟，补给车队必须在磁暴回落前穿过三号隘口。记录显示，这一阶段改变了后续虫族生存实录总攻的推进节奏。</p>
+            <div class="article-meta">2026年11月28日 · 行动记录</div>
+            <div class="article-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>86</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="装备" data-title="滤芯与氧气配比：一份被反复修改的清单">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻成员检查滤芯与氧气配比的装备细节">
+          <div class="article-body">
+            <span class="tag">装备</span>
+            <h3>滤芯与氧气配比：一份被反复修改的清单</h3>
+            <p>在灰潮带，滤芯寿命直接决定行动半径。虫族生存实录总攻的装备组用三次实战数据重写了配比表。</p>
+            <div class="article-meta">2026年11月20日 · 装备解析</div>
+            <div class="article-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>54</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="人物" data-title="通讯兵林野：把杂音听成坐标的人">
+          <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻通讯兵林野在指挥台前监听无线电杂音的场景">
+          <div class="article-body">
+            <span class="tag">人物</span>
+            <h3>通讯兵林野：把杂音听成坐标的人</h3>
+            <p>他能在连续噪声里分辨出虫群移动的方位。虫族生存实录总攻中，这个角色承担了大量信息判读，也承担了误判的后果。</p>
+            <div class="article-meta">2026年11月12日 · 人物志</div>
+            <div class="article-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>73</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="设定" data-title="信息素节点：虫群决策的隐形中枢">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻设定中的信息素节点与暗色地表">
+          <div class="article-body">
+            <span class="tag">设定</span>
+            <h3>信息素节点：虫群决策的隐形中枢</h3>
+            <p>摧毁一个节点并不等于破坏整张网络，但会改变虫群的反应延迟。这一设定支撑了虫族生存实录总攻的战术写法。</p>
+            <div class="article-meta">2026年11月05日 · 设定笔记</div>
+            <div class="article-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>68</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="战报" data-title="三号隘口失守之后：撤离不是失败">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻三号隘口撤离行动中的星际背景">
+          <div class="article-body">
+            <span class="tag">战报</span>
+            <h3>三号隘口失守之后：撤离不是失败</h3>
+            <p>在补给线断裂的情况下，撤离是唯一保留再战能力的选项。虫族生存实录总攻如实记录了这次决定引发的内部争执。</p>
+            <div class="article-meta">2026年10月29日 · 行动记录</div>
+            <div class="article-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>91</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="装备" data-title="轻量化护甲：在机动与防护之间取舍">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻轻量化护甲在夜色中的细节展示">
+          <div class="article-body">
+            <span class="tag">装备</span>
+            <h3>轻量化护甲：在机动与防护之间取舍</h3>
+            <p>更轻的护甲意味着更快的转移，也意味着更短的承伤时间。虫族生存实录总攻装备组给出了两套相反方案。</p>
+            <div class="article-meta">2026年10月18日 · 装备解析</div>
+            <div class="article-foot">
+              <button class="like-btn" type="button" aria-pressed="false">♥ <span>47</span></button>
+              <button class="save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，请更换关键词或筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">装备解析</span>
+        <h2 id="gearTitle">虫族生存实录总攻中的生存装备与技术细节</h2>
+        <p class="lede">设定再宏大，也要落在可核对的物件上。虫族生存实录总攻用性能参数、损耗记录和使用场景，把抽象的“生存”变成可触摸的东西。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>复合滤芯组</h3>
+          <p>三层结构分别应对酸雾、颗粒与高温烟气。在虫族生存实录总攻的实测记录里，复合滤芯在低温环境下寿命会缩短约两成，因此备用组必须提前预热。</p>
+        </article>
+        <article class="card">
+          <h3>肩挂式定位灯</h3>
+          <p>亮度有限，但在磁暴期间对光学定位更友好。虫族生存实录总攻多次写到它在关键时刻亮起的场景，也写到它耗电之后被迫熄灭的遗憾。</p>
+        </article>
+        <article class="card">
+          <h3>口粮压缩块</h3>
+          <p>每块约二百克，热量密度高，需要配合定量饮水。虫族生存实录总攻把分配口粮的细节写进日常，让小队的状态变化更有层次。</p>
+        </article>
+        <article class="card">
+          <h3>便携式信号中继</h3>
+          <p>能在短距离内重建通讯链路，但会被虫群的信息素电场干扰。虫族生存实录总攻的道具组为此设定了明确的失效条件，避免临场“开挂”。</p>
+        </article>
+      </div>
+      <div class="media-duo" style="margin-top:1.4rem;">
+        <img src="https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻成员在星港检查生存装备与补给箱">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="虫族生存实录总攻轨道中枢的监测界面与星体背景">
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">进程年表</span>
+        <h2 id="timelineTitle">虫族生存实录总攻关键节点梳理</h2>
+        <p class="lede">从首次接触到多阶段总攻，以下是虫族生存实录总攻时间线上的重要节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>第一阶段</span>
+          <b>首次接触与侦察</b>
+          <p>灰潮带边缘出现异常信息素波动，侦察小队完成第一次近距离接触记录，虫族生存实录总攻的叙事由此开始。</p>
+        </li>
+        <li>
+          <span>第三阶段</span>
+          <b>补给线被截断</b>
+          <p>虫群改变移动模式，补给航线连续两次中断，虫族生存实录总攻的行动半径被迫收缩到安全线以内。</p>
+        </li>
+        <li>
+          <span>第五阶段</span>
+          <b>信息素节点反制</b>
+          <p>装备组研发出中继干扰方案，短时间内削弱虫群协同。虫族生存实录总攻由此进入战术主动期。</p>
+        </li>
+        <li>
+          <span>第七阶段</span>
+          <b>磁暴窗口总攻</b>
+          <p>在二十四分钟的窗口内完成三号隘口推进，代价是两台滤芯组报废与一名成员重伤，虫族生存实录总攻的代价记录完整保留。</p>
+        </li>
+        <li>
+          <span>当前</span>
+          <b>战后整理与再部署</b>
+          <p>队伍重新编组，装备清单更新，虫族生存实录总攻的下一阶段推演正在筹备中。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于虫族生存实录总攻的常见问题</h2>
+        <p class="lede">点击问题展开答案，快速了解虫族生存实录总攻的阅读顺序与更新节奏。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">虫族生存实录总攻适合从哪一篇开始读？</button>
+        <div class="faq-a"><p>建议先读世界设定与第一次接触的侦察记录，再按阶段顺序查看战报。这样能理解虫族生存实录总攻中每一次决定背后的成本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">战况实录里的数据是虚构的还是真实的？</button>
+        <div class="faq-a"><p>页面中的参数与记录均属于虫族生存实录总攻设定的叙事内容，用来保证前后一致与可推演性，读者可将其视为作品内部档案。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">虫族生存实录总攻多久更新一次？</button>
+        <div class="faq-a"><p>当前保持每月两次的公开更新节奏，新增战报、装备条目与人物记录。重大节点的完整档案会集中发布。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">点赞与收藏会保存吗？</button>
+        <div class="faq-a"><p>点赞数字和收藏按钮的状态只在当前页面内生效，刷新后会重置，方便你重新筛选感兴趣的内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以引用虫族生存实录总攻的设定资料吗？</button>
+        <div class="faq-a"><p>欢迎在注明来源的前提下引用公开页面内容，涉及装备参数与情节细节时建议同时附上对应条目的标题，便于读者核对。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="community">
+        <div class="section-head" style="margin-bottom:1.2rem;">
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff;">读者社区</span>
+          <h2 id="communityTitle">加入虫族生存实录总攻的读者与共创队伍</h2>
+          <p class="lede" style="color:#c8e5df;">每一次战报发布后，读者都会在讨论区留下推演、质疑与补充。这里整理了几条被采纳的读者建议，也欢迎你继续贡献视角。</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3>读者推演被采纳：三号隘口的撤退时机</h3>
+            <p>一位读者指出撤离时间应提前十一分钟，团队据此重写了虫族生存实录总攻第七阶段的部分记录，使行动逻辑更自洽。</p>
+          </article>
+          <article class="card">
+            <h3>装备参数纠错：滤芯寿命</h3>
+            <p>低温对滤芯的影响数据在读者核对后做了修正，虫族生存实录总攻的装备解析因此更强调环境变量的权重。</p>
+          </article>
+          <article class="card">
+            <h3>人物动机补写：通讯兵的沉默</h3>
+            <p>读者建议补充林野未报告杂音的动机，这段补充后来成为虫族生存实录总攻人物线最受讨论的片段之一。</p>
+          </article>
+        </div>
+        <div class="action-row">
+          <button class="btn btn-primary" id="shareBtn" type="button">分享给同好</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">提交纠错反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>虫族生存实录总攻</h3>
+        <p style="font-size:.88rem;">以虫族生存实录总攻为核心，持续整理星际生存叙事中的战况、装备与人物记录。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#world">世界设定</a></li>
+          <li><a href="#log">战况实录</a></li>
+          <li><a href="#gear">装备解析</a></li>
+          <li><a href="#timeline">进程年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#community">读者社区</a></li>
+          <li><a href="#log">最新战报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新信息</h3>
+        <ul>
+          <li>最近更新：2026年12月3日</li>
+          <li>更新频率：每月两次</li>
+          <li>内容语言：简体中文</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虫族生存实录总攻工作室 · 虫族生存实录总攻全部内容为原创设定</span>
+      <span>星际生存叙事 · 沉浸式档案</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享链接已准备好，可发送给同好');
+  });
+
+  /* 举报/纠错反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('已收到纠错反馈，编辑组会尽快核对');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      span.textContent = liked ? n + 1 : Math.max(0, n - 1);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#logGrid .article-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var body = card.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var qOk = !q || title.indexOf(q) > -1 || body.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>

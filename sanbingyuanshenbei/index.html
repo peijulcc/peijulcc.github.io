@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>散兵原神被摁着鸡_散兵角色剧情攻略_原神散兵配队养成</title>
+<meta name="description" content="散兵原神被摁着鸡主题站，聚焦原神散兵角色背景、剧情线、配队养成与深渊实战，提供散兵圣遗物武器选择、词条优先级与版本节奏解析。">
+<meta name="keywords" content="散兵原神被摁着鸡,散兵,原神散兵,散兵配队,散兵养成,散兵剧情">
+<meta name="author" content="散兵研究社">
+<meta property="og:title" content="散兵原神被摁着鸡_散兵角色剧情攻略_原神散兵配队养成">
+<meta property="og:description" content="散兵角色档案、剧情线梳理、配队养成与深渊实战解析，一站读懂散兵。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "散兵原神被摁着鸡",
+  "alternateName": "散兵角色研究站",
+  "url": "https://example.com/scaramouche",
+  "inLanguage": "zh-CN",
+  "description": "散兵原神被摁着鸡主题站，聚焦原神散兵角色背景、剧情线、配队养成与深渊实战解析。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "散兵研究社"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "散兵",
+    "description": "游戏《原神》中的角色散兵，风元素法器角色，兼具剧情深度与实战价值。"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3f6df2;
+  --brand-deep:#2743a8;
+  --brand-soft:#e6ecff;
+  --accent:#f2a03f;
+  --accent-soft:#fdf0dc;
+  --ink:#1c2233;
+  --ink-2:#414960;
+  --ink-3:#6b7488;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#1f9d63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(39,67,168,.10);
+  --shadow-h:0 16px 40px rgba(39,67,168,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,1.1rem + 2.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,.95rem + 1.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,253,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,.9rem + .8vw,1.35rem);
+  color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .75rem;color:var(--ink-2);
+}
+.nav-toggle[aria-expanded="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  padding:.4rem .7rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;transform:translateY(-1px)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(63,109,242,.20),transparent 60%),
+    radial-gradient(700px 380px at 4% 110%,rgba(242,160,63,.20),transparent 62%),
+    linear-gradient(160deg,#eef2ff 0%,#f6f8fd 55%,#fdf6ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:clamp(2rem,4vw,3.6rem) 0;
+}
+.hero .kicker{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-weight:700;font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+  border:1px solid rgba(63,109,242,.25);
+}
+.hero p.lead{color:var(--ink-2);font-size:1.06rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.65rem 1.2rem;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-3);padding:.6rem .9rem}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;padding:1.2rem 0 2.2rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;
+  transition:transform .18s,box-shadow .18s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.3rem;color:var(--brand-deep)}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:clamp(2.2rem,4vw,3.4rem) 0}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;
+  display:block;margin-bottom:.35rem;
+}
+.sec-head p{color:var(--ink-2)}
+
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 4px 16px rgba(39,67,168,.06);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-h);border-color:rgba(63,109,242,.35)}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);margin-bottom:.6rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:999px;padding:.16rem .6rem;margin:0 .3rem .3rem 0;
+}
+.card .tag.warm{color:#8a5a12;background:var(--accent-soft)}
+.card-media{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.1rem;align-items:center}
+.card-media img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line)}
+
+/* timeline */
+.timeline{position:relative;margin:1rem 0 0;padding-left:1.6rem;border-left:2px dashed rgba(63,109,242,.35)}
+.timeline li{position:relative;margin-bottom:1.2rem;list-style:none}
+.timeline li:before{
+  content:"";position:absolute;left:-1.93rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline b{display:block;color:var(--brand-deep)}
+.timeline span{color:var(--ink-2);font-size:.95rem}
+.timeline{list-style:none}
+
+/* filter chips */
+.toolrow{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.4rem .7rem;flex:1 1 240px;max-width:360px;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);font-weight:700;
+  border-radius:999px;padding:.32rem .85rem;font-size:.88rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-3)}
+.empty-note{padding:1.4rem;text-align:center;color:var(--ink-3);background:var(--card);border:1px dashed var(--line);border-radius:14px}
+
+/* article list */
+.art{
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  margin-bottom:1rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.art:hover{transform:translateY(-3px);box-shadow:var(--shadow-h);border-color:rgba(63,109,242,.35)}
+.art h3{margin-bottom:.35rem}
+.art .meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.5rem}
+.art p{color:var(--ink-2);margin-bottom:.6rem}
+.art-actions{display:flex;flex-direction:column;gap:.5rem;min-width:104px}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.38rem .6rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-2);display:flex;align-items:center;gap:.35rem;justify-content:center;
+  transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.mini.liked{border-color:#ea6a6a;color:#c62828;background:#fdecec}
+.mini.saved{border-color:var(--accent);color:#8a5a12;background:var(--accent-soft)}
+
+/* faq */
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;margin-bottom:.8rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:rgba(63,109,242,.45);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary:after{content:"＋";color:var(--brand);font-weight:800}
+details.faq[open] summary:after{content:"－"}
+details.faq .ans{padding-top:.6rem;color:var(--ink-2);border-top:1px dashed var(--line);margin-top:.6rem}
+
+/* comment */
+.comment-open-btn{margin-top:.4rem}
+.comment-list{margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.7rem;display:none}
+.comment-list.open{display:block}
+.comment{font-size:.92rem;color:var(--ink-2);padding:.45rem 0;border-bottom:1px dotted var(--line)}
+.comment b{color:var(--ink);font-size:.9rem}
+.comment:last-child{border-bottom:0}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#5b86f5);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,3vw,2.4rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow-h);
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:rgba(255,255,255,.88);margin:0}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.26)}
+.cta .btn-w{background:#fff;color:var(--brand-deep)}
+.cta .btn-w:hover{transform:translateY(-2px);text-decoration:none}
+
+/* footer */
+footer{background:#141a2b;color:#c8d0e4;padding:2.4rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer a{color:#c8d0e4}
+footer a:hover{color:#fff}
+.foot-note{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8e99b3}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 12px 32px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,43,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90;
+}
+.modal.open{display:flex}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:560px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin-top:0}
+.modal-card .close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:10px;padding:.25rem .6rem;font-weight:800;
+}
+.modal-card textarea,.modal-card input[type="text"]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;
+  font-family:inherit;font-size:.95rem;margin-bottom:.7rem;
+}
+
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-weight:800;box-shadow:var(--shadow-h);
+  opacity:0;pointer-events:none;transition:all .25s;z-index:70;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.55rem .7rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .card-media{grid-template-columns:1fr}
+  .art{grid-template-columns:1fr}
+  .art-actions{flex-direction:row;flex-wrap:wrap}
+  .art-actions .mini{flex:1 1 auto}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap head-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>散兵原神被摁着鸡</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#profile">角色档案</a>
+      <a href="#story">剧情线</a>
+      <a href="#build">养成配队</a>
+      <a href="#guide">实战笔记</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#join">加入研究社</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="profile">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <span class="kicker">原神 · 散兵角色研究</span>
+          <h1>散兵原神被摁着鸡：角色解析与实战养成全览</h1>
+          <p class="lead">
+            从稻妻的隐秘身世到须弥的浮世转变，散兵一直是《原神》叙事里最难被简单定义的角色之一。
+            本站以“散兵原神被摁着鸡”为核心主题，系统整理散兵的角色档案、剧情脉络、风元素法器养成路径、配队思路与深渊实战笔记，
+            让喜欢散兵的旅行者能够在一个页面里完成从入坑了解、资源规划到实战复盘的全部功课。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#build">查看养成要点</a>
+            <a class="btn btn-ghost" href="#story">先读剧情线</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://picsum.photos/seed/scaramouche-hero/1200/900" alt="原神散兵白发角色形象与风元素法器主题插画">
+          <figcaption>散兵 · 风元素法器角色主题印象图</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="站点核心数据">
+        <div class="stat"><b>6</b><span>剧情阶段梳理</span></div>
+        <div class="stat"><b>12</b><span>实战笔记条目</span></div>
+        <div class="stat"><b>4</b><span>主流配队方向</span></div>
+        <div class="stat"><b>2026</b><span>版本内容同步</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Storyline</span>
+        <h2>散兵剧情线：从人偶到自我的六段旅程</h2>
+        <p>散兵的故事并非单点爆发，而是由多个地域、多个版本逐步拼接而成。理解剧情顺序，是判断角色动机与台词重量的前提，也是很多人搜索散兵原神被摁着鸡时想找的第一层答案。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>第一层：被制造与被遗弃</h3>
+          <p>
+            散兵的起点是雷电影为承载神之心而造出的人偶。它具备完整的情感反应，却因为一次无意识流泪被判定为“过于柔软”。这段经历种下了他后来对“无用”与“脆弱”的极端敏感——在很多散兵的台词里，能反复听到对“被抛弃者”的冷言与回避。
+          </p>
+        </div>
+        <div class="card">
+          <h3>第二层：流浪与身份撕裂</h3>
+          <p>
+            流浪是第二段底色。他曾以不同名字行走于稻妻各地，也曾在善良的养母与教令院外围的边缘人群中短暂停留。每一次名字的更换，都是对自我定义的一次失败尝试。散兵在这里形成的重要特征，是他无法接受任何人以“同情”的方式对待自己。
+          </p>
+        </div>
+        <div class="card">
+          <h3>第三层：愚人众的执行官时期</h3>
+          <p>
+            流浪者选择加入愚人众，是散兵剧情线的一次强转折。他把情感压缩成目标，用“完成一项任务”来证明自身价值。这一阶段的散兵在原神社区里讨论度极高：一方面他冷酷、精准、行动力极强；另一方面，他的所有强硬都建立在极其脆弱的自我评价之上。
+          </p>
+        </div>
+        <div class="card">
+          <h3>第四层：须弥的机制与真相</h3>
+          <p>
+            须弥正机之神事件，是散兵剧情线信息密度最高的部分。机制的外壳之下，是大量关于“被造物是否可以拥有自我”的追问。当散兵第一次正面对上自己一路行走的动机时，那种几乎失控的激烈反应，说明他一直在回避的不是失败，而是无意义的空洞感。
+          </p>
+        </div>
+        <div class="card">
+          <h3>第五层：归零与重新命名</h3>
+          <p>
+            后续剧情让散兵完成了非常冷静的一次反问：如果前提不成立，那自己是否仍要立于此地？在世界树节点的处理方式上，故事选择了与大多数角色截然不同的路径。也正因如此，散兵的转变并不是“被拯救”，而是他自己重新选择了自己的位置。
+          </p>
+        </div>
+        <div class="card">
+          <h3>第六层：以流浪者之身继续</h3>
+          <p>
+            成为流浪者之后，散兵的语气依旧保留着轻微的粗糙与防御感，但行动已经明显偏向合作与守护。这正是散兵这个角色最有辨识度的成长弧：不抛弃过去，也不被过去定义。喜欢散兵的旅行者，往往会被这种拒绝过度煽情的收束方式打动。
+          </p>
+        </div>
+      </div>
+
+      <div class="card card-media" style="margin-top:1.2rem">
+        <img src="https://picsum.photos/seed/scaramouche-story/800/500" alt="散兵剧情线梳理：流浪、执行官与须弥阶段的时间轴">
+        <div>
+          <h3>为什么先理清剧情，再谈养成</h3>
+          <p>
+            玩法攻略解决“怎么打”，剧情线解决“为什么喜欢”。对散兵而言，后者往往才是长期使用的真正动力。很多旅行者在第一次接触散兵时，会因为他尖锐的台词产生距离感；等到剧情补完，再回看早期台词，感受会完全不同。把这条时间轴记住，你在组队、取名字、写同人时都会更有依据。
+          </p>
+          <span class="tag">剧情考据</span><span class="tag warm">角色背景</span><span class="tag">须弥</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="build">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Build &amp; Team</span>
+        <h2>散兵养成配队：风元素法器角色的完整路线</h2>
+        <p>散兵作为风元素法器角色，战斗逻辑围绕“普攻重击输出 + 空中浮空机动 + 天赋增伤”三条线展开。理解每一条线的作用，比记住具体数字更重要。</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>定位与输出模式</h3>
+          <p>
+            散兵的输出结构偏向持续普攻与重击循环，在浮空状态下可以规避大量地面攻击，同时保持稳定节奏。这个特性让散兵在单体持续输出和带机动性的场景里非常舒服，也让散兵的操作体验区别于传统站桩法器角色。
+          </p>
+          <span class="tag">主C定位</span><span class="tag warm">浮空机动</span>
+        </div>
+        <div class="card">
+          <h3>圣遗物选择思路</h3>
+          <p>
+            优先考虑能直接放大普攻与重击收益的四件套，其次再考虑元素充能与生存词条。散兵原神被摁着鸡的内容里最常被问的是词条优先级：攻击力百分比、风元素伤害加成、暴击率与暴击伤害之间需要根据武器基础值平衡，暴击率低于六成时应优先补暴击。
+          </p>
+          <span class="tag">词条优先级</span>
+        </div>
+        <div class="card">
+          <h3>武器搭配梯度</h3>
+          <p>
+            专武方向的收益在于普攻加成与浮空状态的额外联动；通用法器则更看重基础攻击与暴击属性。如果资源有限，散兵仍然可以靠圣遗物词条补足差距，不必因为武器入手顺序而放弃角色培养。
+          </p>
+          <span class="tag">武器梯度</span>
+        </div>
+        <div class="card">
+          <h3>配队一：风系增益型</h3>
+          <p>
+            以减抗与元素附着为主，最大化散兵持续输出的单轮伤害。适合对爆发节奏要求较高、追求稳定循环的旅行者。关键点是保证减抗窗口覆盖散兵的浮空输出期，不要让增益时间浪费在走位上。
+          </p>
+          <span class="tag warm">减抗</span><span class="tag">稳定循环</span>
+        </div>
+        <div class="card">
+          <h3>配队二：友伤增益型</h3>
+          <p>
+            通过队友提供攻击力、暴击与充能支持，把散兵的普攻重击推到更高峰值。实操中需要注意生存位是否足够，尤其在高压深渊里，浮空也有无法覆盖的AOE，站位依然重要。
+          </p>
+          <span class="tag">增伤链</span>
+        </div>
+        <div class="card">
+          <h3>配队三：双核输出型</h3>
+          <p>
+            让散兵承担一部分直伤，另一名角色补足爆发窗口外的空档。这种配置对操作节奏要求更高，但综合效率不错。适合已经有成熟角色池、想要更灵活应对不同深渊环境的旅行者。
+          </p>
+          <span class="tag">双核切换</span><span class="tag warm">深渊适配</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Field Notes</span>
+        <h2>实战笔记：可筛选的散兵记录条目</h2>
+        <p>下面的条目按主题整理了散兵在实际战斗与养成过程中的关键观察。可以用搜索框过滤，也可以点击标签快速筛选，找到你当前最关心的问题。</p>
+      </div>
+
+      <div class="toolrow">
+        <div class="search-box">
+          <span aria-hidden="true">🔎</span>
+          <label class="skip" for="searchInput">搜索散兵笔记</label>
+          <input id="searchInput" type="search" placeholder="搜索：深渊、词条、浮空、配队…" autocomplete="off">
+        </div>
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="词条" aria-pressed="false">词条</button>
+        <button class="chip" data-tag="深渊" aria-pressed="false">深渊</button>
+        <button class="chip" data-tag="配队" aria-pressed="false">配队</button>
+        <button class="chip" data-tag="操作" aria-pressed="false">操作</button>
+        <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+        <span class="result-note" id="resultNote">共 8 条</span>
+      </div>
+
+      <div id="artList">
+
+        <article class="art" data-tags="词条 养成">
+          <div>
+            <h3>散兵词条优先级：先补短板再堆上限</h3>
+            <div class="meta">养成 · 2026 版 · 阅读约 2 分钟</div>
+            <p>很多旅行者会先追求暴击伤害上限，结果实战波动很大。更稳的做法是先把暴击率提到可接受区间，再堆暴击伤害；攻击力百分比与风元素伤害加成则按圣遗物实际数值做平衡。真正影响散兵手感的是循环稳定性，而不是面板上的单一高数字。</p>
+            <button class="mini comment-open-btn" data-comments="散兵词条：暴击率建议 65%~75%，其余再堆爆伤；风伤杯与攻击杯的差距要用实测而不是猜。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者A：</b>我先堆暴击率后，深渊表现确实稳定了很多。</div>
+              <div class="comment"><b>旅行者B：</b>风伤杯在浮空输出期收益更直观，建议优先。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">128</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="art" data-tags="深渊 操作">
+          <div>
+            <h3>深渊里的浮空节奏：什么时候起飞最划算</h3>
+            <div class="meta">实战 · 2026 版 · 阅读约 3 分钟</div>
+            <p>散兵的浮空状态既是增益窗口，也是机动窗口。在深渊对多阶段敌人时，建议把浮空与敌人的技能空档对齐，这样既能吃满增伤，也能减少闪避消耗。遇到强制位移的机制时，宁可落地重来一轮，也不要硬顶到浮空结束。</p>
+            <button class="mini comment-open-btn" data-comments="深渊里散兵的浮空时机要跟队友增益走，减抗或增伤覆盖不到浮空期就等于浪费输出。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者C：</b>我一般是先放队友技能再起飞，确实更顺。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">96</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-2">复制链接</button>
+          </div>
+        </article>
+
+        <article class="art" data-tags="配队 深渊">
+          <div>
+            <h3>散兵配队选择：减抗窗口与生存位的取舍</h3>
+            <div class="meta">配队 · 2026 版 · 阅读约 3 分钟</div>
+            <p>散兵配队最常见的纠结点在于是否带纯生存位。带得够了循环稳定，但输出峰值下降；带得少了上限更高，但容错变低。建议按深渊层数与自身操作熟练度调整，不要把某一套配队当成唯一答案。</p>
+            <button class="mini comment-open-btn" data-comments="散兵配队的关键是对齐增益窗口，队友技能顺序比单纯堆角色强度更重要。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者D：</b>高练之后我换成更激进的配置，深渊反而更快了。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">151</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-3">复制链接</button>
+          </div>
+        </article>
+
+        <article class="art" data-tags="操作 养成">
+          <div>
+            <h3>普攻重击循环技巧：如何减少无效动作</h3>
+            <div class="meta">操作 · 2026 版 · 阅读约 2 分钟</div>
+            <p>散兵的输出效率取决于动作衔接。重击的距离判断、落地后的补能节奏，都是可以练出来的。建议先在低压力场景里固定一套循环，再逐步加入闪避与换人手法，不要一上来就追求极限秒伤。</p>
+            <button class="mini comment-open-btn" data-comments="散兵普攻重击衔接要控制距离，太远会打空，太近容易被贴身技能打断。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者E：</b>练熟循环后手感提升非常明显。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">74</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-4">复制链接</button>
+          </div>
+        </article>
+
+        <article class="art" data-tags="剧情">
+          <div>
+            <h3>散兵台词语气演变：从尖锐到克制的三次转折</h3>
+            <div class="meta">剧情 · 2026 版 · 阅读约 3 分钟</div>
+            <p>如果把散兵的台词按剧情顺序排列，会发现转折点非常清楚：早期偏防御，中期偏攻击性，后期开始出现反问与留白。这种变化不是性格突变，而是他逐渐愿意承认自己的不确定。理解这一点，再看散兵与原神世界观里的其他角色互动，会更有层次。</p>
+            <button class="mini comment-open-btn" data-comments="散兵的台词演变是他角色弧的核心证据，比单纯的外形变化更有说服力。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者F：</b>须弥那段真的让我重新认识这个角色。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">203</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-5">复制链接</button>
+          </div>
+        </article>
+
+        <article class="art" data-tags="词条 深渊">
+          <div>
+            <h3>元素充能到底要不要堆：散兵循环的现实答案</h3>
+            <div class="meta">养成 · 2026 版 · 阅读约 2 分钟</div>
+            <p>散兵的充能需求高度依赖队伍。若队友能提供稳定充能，散兵本身可以更偏向输出词条；若队伍充能紧张，适当补一点充能反而能提升整体节奏。判断标准不是面板数字，而是你在实战里能否按计划开出关键技能。</p>
+            <button class="mini comment-open-btn" data-comments="充能词条属于节奏型资源，够用就好，溢出等于浪费输出。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者G：</b>我换成充能沙之后循环顺了，总伤害反而更高。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">88</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-6">复制链接</button>
+          </div>
+        </article>
+
+        <article class="art" data-tags="配队 操作">
+          <div>
+            <h3>新手散兵上手指南：前三天该做什么</h3>
+            <div class="meta">新手 · 2026 版 · 阅读约 2 分钟</div>
+            <p>刚获得散兵时，不必急着练到极限。第一周先把普攻重击循环练顺，再补基础圣遗物与武器；第二周开始尝试两套配队，对比自己的操作习惯；第三周再进入深渊复盘。这个节奏比一上来抄满配更稳妥，也能避免资源浪费。</p>
+            <button class="mini comment-open-btn" data-comments="新手期最重要的是练循环和理解散兵的浮空机制，而不是追面板。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者H：</b>按这个节奏来，确实少走了很多弯路。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">64</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-7">复制链接</button>
+          </div>
+        </article>
+
+        <article class="art" data-tags="剧情 养成">
+          <div>
+            <h3>散兵原神被摁着鸡：这个说法背后的社区讨论</h3>
+            <div class="meta">社区 · 2026 版 · 阅读约 2 分钟</div>
+            <p>“散兵原神被摁着鸡”是玩家社区里带着调侃意味的表达，本质上反映了散兵这个角色在强度与剧情双重维度上的高讨论度。有人用它形容散兵在实战里被针对时的场面，也有人用它提醒新手不要盲目跟风配队。无论如何，理性看待角色强度、尊重不同玩法，才是社区讨论该有的样子。</p>
+            <button class="mini comment-open-btn" data-comments="社区梗要玩得开心，但别上升人身攻击，理性讨论角色本身更有意思。" type="button">展开评论</button>
+            <div class="comment-list">
+              <div class="comment"><b>旅行者I：</b>讨论强度可以，别带节奏就好。</div>
+            </div>
+          </div>
+          <div class="art-actions">
+            <button class="mini like-btn" type="button">点赞 <span class="like-num">112</span></button>
+            <button class="mini save-btn" type="button">收藏</button>
+            <button class="mini share-btn" type="button" data-link="guide-8">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-note" id="emptyNote" hidden>没有找到匹配的条目，换个关键词试试，比如“深渊”“词条”“配队”。</div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见疑问：关于散兵与原神的高频问题</h2>
+        <p>以下问题整理自社区讨论中反复出现的困惑，点击展开即可查看回答。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>散兵适合新手吗？</summary>
+        <div class="ans">散兵的操作门槛中等，浮空机制给了他不错的容错，但需要花一点时间练普攻重击循环。新手可以先用保守配队熟悉手感，再逐步提高激进度，不必一开始就追求极限伤害。</div>
+      </details>
+      <details class="faq">
+        <summary>散兵和流浪者是同一个角色吗？</summary>
+        <div class="ans">是的，流浪者是散兵在剧情与角色命名上的延续。两者是同一角色的不同阶段，理解这段变化有助于看懂散兵的台词语气与行为动机。</div>
+      </details>
+      <details class="faq">
+        <summary>散兵圣遗物主词条怎么选？</summary>
+        <div class="ans">通常以攻击力百分比、风元素伤害加成、暴击类词条为主。具体选择要结合武器与队伍增益，暴击率偏低时优先补暴击率，风伤杯在浮空输出期收益更直观。</div>
+      </details>
+      <details class="faq">
+        <summary>没有专武还能玩散兵吗？</summary>
+        <div class="ans">完全可以。散兵的伤害结构对圣遗物词条依赖较强，通用法器也能通过词条补足差距。先把手感与循环练顺，再考虑武器替换，是更稳妥的养成顺序。</div>
+      </details>
+      <details class="faq">
+        <summary>散兵在深渊里表现如何？</summary>
+        <div class="ans">散兵在需要持续输出与机动规避的场景里表现稳定，但面对强制位移或高频AOE时需要更细的浮空时机判断。合理配队和站位的价值，往往大于单纯堆高面板。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入散兵研究社</h2>
+          <p>把散兵的剧情考据、养成数据与实战复盘持续更新下去，需要更多旅行者的参与。你可以提交自己的散兵配队记录、深渊实测结果或剧情解读，我们会整理成更易读的条目。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-w" id="submitBtn" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="copySiteBtn" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>散兵原神被摁着鸡</h3>
+        <p>专注《原神》散兵角色档案、剧情梳理、养成配队与深渊实战的中文主题站。内容持续更新，欢迎理性讨论与投稿。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="foot-links">
+          <li><a href="#profile">角色档案</a></li>
+          <li><a href="#story">剧情线梳理</a></li>
+          <li><a href="#build">养成配队</a></li>
+          <li><a href="#guide">实战笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul class="foot-links">
+          <li><a href="#build">散兵圣遗物词条</a></li>
+          <li><a href="#build">散兵配队思路</a></li>
+          <li><a href="#faq">散兵常见疑问</a></li>
+          <li><a href="#story">散兵剧情考据</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">© 2026 散兵研究社 · 本站为角色主题内容站，与游戏官方无关。关键词：散兵原神被摁着鸡、原神散兵、散兵配队、散兵养成、散兵剧情。</p>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p style="color:var(--ink-2)">分享你的散兵配队记录、深渊实测或剧情解读。内容提交后会用于站内条目的整理。</p>
+    <label class="skip" for="subTitle">标题</label>
+    <input id="subTitle" type="text" placeholder="内容标题，例如：散兵双核配队深渊实测">
+    <label class="skip" for="subBody">正文</label>
+    <textarea id="subBody" rows="5" placeholder="写下你的观察与结论，建议包含队伍配置、词条与实战环境"></textarea>
+    <button class="btn btn-primary" id="submitSend" type="button">提交内容</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = mainNav.querySelectorAll('a');
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      var h = a.getAttribute('href').slice(1);
+      if(h === current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var arts = document.querySelectorAll('#artList .art');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    arts.forEach(function(art){
+      var tags = art.getAttribute('data-tags') || '';
+      var text = art.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      if(tagOk && qOk){
+        art.style.display = '';
+        shown++;
+      } else {
+        art.style.display = 'none';
+      }
+    });
+    resultNote.textContent = '共 ' + shown + ' 条';
+    emptyNote.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞、收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢支持散兵内容');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '已收藏';
+        showToast('已加入散兵笔记收藏');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.comment-open-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var list = btn.nextElementSibling;
+      if(!list) return;
+      var open = list.classList.toggle('open');
+      btn.textContent = open ? '收起评论' : '展开评论';
+    });
+  });
+
+  /* 复制链接 */
+  var baseUrl = location.href.split('#')[0];
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-link');
+      var url = baseUrl + '#guide-' + id;
+      copyText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    });
+  });
+  document.getElementById('copySiteBtn').addEventListener('click', function(){
+    copyText(baseUrl).then(function(){
+      showToast('本站链接已复制');
+    }, function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        ok ? resolve() : reject();
+      }catch(e){ reject(e); }
+    });
+  }
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var submitBtn = document.getElementById('submitBtn');
+  var submitSend = document.getElementById('submitSend');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('subTitle').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  submitBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  submitSend.addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    var b = document.getElementById('subBody').value.trim();
+    if(!t || !b){
+      showToast('请填写标题和正文内容');
+      return;
+    }
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+    closeModal();
+    showToast('投稿已提交，感谢参与散兵研究社');
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王大虎打工记_草根职场故事_打工人成长日记</title>
+<meta name="description" content="王大虎打工记：一部记录普通人从流水线到管理岗的草根职场长篇记录，讲述王大虎的打工经历、求职经验、工资变化与生活感悟。">
+<meta name="keywords" content="王大虎打工记,王大虎,打工故事,草根职场,打工人,求职经历">
+<meta property="og:title" content="王大虎打工记_草根职场故事_打工人成长日记">
+<meta property="og:description" content="王大虎打工记：记录普通人从流水线到管理岗的草根职场长篇记录。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#14505f;
+  --brand-light:#e6f2f6;
+  --accent:#e08a3c;
+  --accent-dark:#c26f24;
+  --ink:#1f2a30;
+  --ink-soft:#4a5a63;
+  --bg:#f6f9fa;
+  --card:#ffffff;
+  --line:#d9e4e9;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(20,80,95,.10);
+  --shadow-lg:0 14px 40px rgba(20,80,95,.16);
+  font-size:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;color:var(--ink);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.05rem;height:2.05rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  white-space:nowrap;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#14505f 0%,#1f6f8b 52%,#2b8aa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.8rem;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);margin:.2rem 0 1rem;color:#fff;letter-spacing:.02em;}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.22rem .75rem;border-radius:999px;font-size:.85rem;letter-spacing:.06em;
+}
+.hero p.lead{font-size:1.06rem;color:rgba(255,255,255,.92);max-width:36rem;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;padding:.72rem 1.35rem;
+  font-size:.98rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1500;box-shadow:0 8px 22px rgba(224,138,60,.34);}
+.btn-primary:hover{background:#f0a055;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.28);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap;}
+.hero-stats div{display:flex;flex-direction:column;}
+.hero-stats strong{font-size:1.5rem;color:var(--accent);line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.8);}
+
+/* ===== Sections ===== */
+section{padding:3.4rem 0;}
+.section-head{max-width:52rem;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  color:var(--accent-dark);font-weight:700;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem);margin:.1rem 0 .6rem;}
+.section-head p{color:var(--ink-soft);margin:0;font-size:1rem;}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== Cards ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd7e1;}
+.card h3{margin:.55rem 0 .5rem;font-size:1.14rem;}
+.card p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+.card .tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;
+}
+.card .thumb{border-radius:10px;overflow:hidden;margin-bottom:.9rem;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.05);}
+
+/* ===== Chapters / filter ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .9rem;font-size:.95rem;
+  min-width:12rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,139,.16);}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.chapter{display:flex;flex-direction:column;}
+.chapter .meta{font-size:.82rem;color:#7b8c94;display:flex;justify-content:space-between;margin-bottom:.4rem;}
+.chapter h3{font-size:1.05rem;margin:.2rem 0 .55rem;}
+.chapter .excerpt{font-size:.94rem;color:var(--ink-soft);flex:1;}
+.chapter-actions{display:flex;gap:.5rem;margin-top:1rem;align-items:center;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:9px;padding:.35rem .7rem;font-size:.85rem;cursor:pointer;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.mini-btn.liked{background:#fdeaea;border-color:#e9a5a5;color:#b43b3b;}
+.mini-btn.saved{background:#fff4e2;border-color:#e8c48a;color:var(--accent-dark);}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:2rem;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent));}
+.timeline li{position:relative;padding:0 0 1.6rem 1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:.1rem 0 .3rem;font-size:1.06rem;}
+.timeline .year{font-size:.84rem;font-weight:700;color:var(--accent-dark);letter-spacing:.08em;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+
+/* ===== Quote / feature ===== */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.feature img{border-radius:18px;box-shadow:var(--shadow-lg);}
+.quote{
+  background:var(--brand-dark);color:#eaf5f8;border-radius:18px;padding:2rem;
+  box-shadow:var(--shadow-lg);
+}
+.quote h3{color:#fff;margin-top:0;font-size:1.25rem;}
+.quote blockquote{margin:0 0 1rem;font-size:1.02rem;color:#d7eaef;border-left:3px solid var(--accent);padding-left:1rem;}
+.quote footer{font-size:.9rem;color:#a9cdd6;}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem;max-width:56rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .22s;flex:0 0 auto;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.96rem;}
+
+/* ===== Footer ===== */
+.site-footer{background:#123642;color:#c6dbe2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.92rem;margin:0 0 .6rem;color:#a9c6cf;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c6dbe2;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#8fadb7;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;transform:translateY(8px);
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);z-index:99;
+  background:#123642;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .28s;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3rem;}
+  .hero-figure{order:-1;}
+  .grid-3,.chapters{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .8rem;font-size:1rem;}
+  .feature{grid-template-columns:1fr;}
+  .grid-3,.grid-2,.chapters{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box input{min-width:0;width:100%;}
+  .search-box{width:100%;}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"王大虎打工记",
+  "url":"https://wangdahu-dagongji.example.com/",
+  "description":"王大虎打工记是一部记录普通人从流水线到管理岗的草根职场长篇记录，呈现王大虎的打工经历、求职经验与生活感悟。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"王大虎打工记",
+    "logo":"https://wangdahu-dagongji.example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://wangdahu-dagongji.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="王大虎打工记 首页">
+      <span class="logo-mark" aria-hidden="true">虎</span>王大虎打工记
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">故事档案</a></li>
+        <li><a href="#chapters">打工章回</a></li>
+        <li><a href="#timeline">十年时间线</a></li>
+        <li><a href="#insight">经验笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于与联络</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">草根职场长篇记录 · 2016—2026</span>
+        <h1 id="hero-title">王大虎打工记：一个普通人的十年搬砖现场</h1>
+        <p class="lead">王大虎打工记不是传奇，它更像一本被翻旧了的工牌。从电子厂流水线的第一张饭卡，到东莞车间里的班组长，再到2026年秋天的仓储调度岗，十年里每一次换厂、每一次涨薪、每一次被退回的简历，都被完整记了下来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">▼ 进入章回目录</a>
+          <a class="btn btn-ghost" href="#timeline">查看时间线</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10</strong><span>年打工跨度</span></div>
+          <div><strong>42</strong><span>篇完整章回</span></div>
+          <div><strong>6</strong><span>座城市轨迹</span></div>
+          <div><strong>3.4倍</strong><span>月薪变化</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="王大虎打工记中的车间夜班场景，工人正在流水线旁专注作业" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="band" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Story Archive</span>
+        <h2 id="about-title">故事档案：王大虎打工记到底是什么</h2>
+        <p>它是一部按时间顺序整理的长篇打工记录，也是一份写给后来者的说明书。王大虎打工记用最朴素的方式，把普通人如何找到第一份工作、如何在流水线站稳、如何从执行岗走向带人岗的过程讲清楚。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=80" alt="王大虎打工记中的城市工业区清晨街景" width="700" height="440" loading="lazy"></div>
+          <span class="tag">起点</span>
+          <h3>第一张工牌</h3>
+          <p>2016年春天，王大虎带着四百二十元现金和一只旧旅行箱南下，在招工栏前站了整整一个上午。王大虎打工记从这里开始，记录一名零经验的年轻人如何靠一份临时工岗位完成身份切换。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="王大虎打工记里团队协作开会的车间管理场景" width="700" height="440" loading="lazy"></div>
+          <span class="tag">转折</span>
+          <h3>从站岗到带班</h3>
+          <p>2019年冬天，一条产线因为良率波动缺人。王大虎主动补位，用三个月把交接记录做成了表格，这份表格后来成了他从操作工转向班组长的重要凭证。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=80" alt="王大虎打工记中记录工资单与排班表的桌面场景" width="700" height="440" loading="lazy"></div>
+          <span class="tag">方法</span>
+          <h3>把账算清</h3>
+          <p>王大虎打工记反复强调一件事：工资不是问出来的，是算出来的。加班费基数、工时上限、社保扣缴比例，每一项都被他记在本子上，十年积累了七本。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="王大虎打工记中深夜宿舍与台灯下的学习场景" width="700" height="440" loading="lazy"></div>
+          <span class="tag">学习</span>
+          <h3>宿舍夜校</h3>
+          <p>没有人给他布置作业。王大虎在宿舍上铺支起小桌板，学Excel、学排班、学基础测量，王大虎打工记中的很多转折，都发生在别人打牌的时间段。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=80" alt="王大虎打工记里跨城求职面试准备现场" width="700" height="440" loading="lazy"></div>
+          <span class="tag">求职</span>
+          <h3>六城求职地图</h3>
+          <p>东莞、惠州、苏州、昆山、成都、合肥。王大虎打工记把每次跨城求职的成本算得明明白白：车票、住宿、误工、试用期折损，一共十一项，全部列进表格。</p>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="王大虎打工记中调度岗团队讨论日常工作场景" width="700" height="440" loading="lazy"></div>
+          <span class="tag">现在</span>
+          <h3>仓储调度岗</h3>
+          <p>2026年秋，王大虎在一家区域物流中心任仓储调度员，负责日结、异常和车辆衔接。王大虎打工记仍在更新，因为真正的打工生活没有大结局。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chapters-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Chapters</span>
+        <h2 id="chapters-title">打工章回目录</h2>
+        <p>按主题筛选或直接搜索，就能在同一条时间线上找到对应的王大虎打工记章回。点赞表示读过，收藏表示想回头再看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="章回主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="求职">求职</button>
+          <button class="chip" data-filter="流水线">流水线</button>
+          <button class="chip" data-filter="带班">带班</button>
+          <button class="chip" data-filter="钱与账">钱与账</button>
+          <button class="chip" data-filter="生活">生活</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="chapterSearch">搜索章回</label>
+          <input id="chapterSearch" type="search" placeholder="搜索标题或主题，如 加班 / 面试" aria-label="搜索章回">
+        </div>
+      </div>
+
+      <div class="chapters" id="chapterList">
+        <article class="card chapter" data-cat="求职" data-title="四百二十元的南下路">
+          <div class="meta"><span>第 01 回</span><span>2016 · 春</span></div>
+          <h3>四百二十元的南下路</h3>
+          <p class="excerpt">王大虎打工记的第一笔成本核算：车票、被褥、押金和三天饭钱之后，口袋里只剩一百六十元。他被三个中介拒绝，最终在第四个窗口拿到临时工登记单。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="128">👍 128</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="流水线" data-title="第八工位的三秒">
+          <div class="meta"><span>第 04 回</span><span>2016 · 夏</span></div>
+          <h3>第八工位的三秒</h3>
+          <p class="excerpt">标准作业时间是三秒一次，王大虎最初只能做到五秒。他用两周把动作拆成七段，逐段提速，王大虎打工记记录了一名新人如何被产线节奏接纳。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="176">👍 176</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="钱与账" data-title="加班费别再问了">
+          <div class="meta"><span>第 07 回</span><span>2017 · 春</span></div>
+          <h3>加班费别再问了，自己算</h3>
+          <p class="excerpt">王大虎打工记中最实用的一页：基数怎么定、平日与休息日倍数差多少、调休怎么折。他第一次发现自己少算的工龄补贴，是三百二十元。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="241">👍 241</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="带班" data-title="那张交接表">
+          <div class="meta"><span>第 14 回</span><span>2019 · 冬</span></div>
+          <h3>那张交接表改变了他</h3>
+          <p class="excerpt">良率波动、物料错配、人员缺岗，三件事叠在同一天。王大虎做了一张交接表把责任和时点写清，主管第一次把排班权交到他手里。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="305">👍 305</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="求职" data-title="跨城面试三次折损">
+          <div class="meta"><span>第 21 回</span><span>2021 · 秋</span></div>
+          <h3>跨城面试的三次折损</h3>
+          <p class="excerpt">一次面试要请两天假，扣一天工资，车票和住宿四百六。王大虎打工记把这笔账摆出来：跳槽不是勇敢，是必须跑赢折损的算术题。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="198">👍 198</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="带班" data-title="十二个新人怎么带">
+          <div class="meta"><span>第 28 回</span><span>2023 · 春</span></div>
+          <h3>十二个新人怎么带</h3>
+          <p class="excerpt">王大虎打工记里最耗心力的一章。他不许自己在工位上吼人，而是把每个新人的卡点写在小纸条上，贴在工具箱内侧，一天改一条。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="356">👍 356</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="生活" data-title="六人宿舍的规矩">
+          <div class="meta"><span>第 33 回</span><span>2024 · 夏</span></div>
+          <h3>六人宿舍的规矩</h3>
+          <p class="excerpt">夜班和白班混住，最需要的是默契。王大虎打工记写了宿舍里那份手写的《安静时段约定》，以及它让三个人保住的工作。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="163">👍 163</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="钱与账" data-title="一分钱也要记账">
+          <div class="meta"><span>第 38 回</span><span>2025 · 冬</span></div>
+          <h3>一分钱也要记账</h3>
+          <p class="excerpt">十年七本账，从每月三百六十元到如今的结余四千。王大虎打工记把消费按必要、学习、人情、消耗四类分开，省钱不等于省生活。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="221">👍 221</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter" data-cat="流水线" data-title="从操作到调度">
+          <div class="meta"><span>第 42 回</span><span>2026 · 秋</span></div>
+          <h3>从操作到调度，位置换了</h3>
+          <p class="excerpt">物流仓库里，王大虎面对的不再是工位，而是时间表。他在王大虎打工记的最新一回里写道：管好时间，比管好一个人的手更难。</p>
+          <div class="chapter-actions">
+            <button class="mini-btn like" data-count="412">👍 412</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有匹配的章回，换个关键词或清除筛选试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="band" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timeline-title">十年时间线：王大虎打工记的六个节点</h2>
+        <p>把王大虎打工记压缩成六个节点，会看到一条并不笔直、但方向清晰的路线。每一次变动都有代价，也都有可复盘的依据。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="year">2016</span>
+          <h3>入厂：从临时工到正式工</h3>
+          <p>第一份工作是电子厂插件岗，时薪偏低但提供住宿。王大虎用五十六天转正，第一次拿到包含全勤与工龄的工资条。王大虎打工记的第一本笔记就是从这张工资条背面开始的。</p>
+        </li>
+        <li>
+          <span class="year">2017</span>
+          <h3>换岗：从插件到质检</h3>
+          <p>质检岗要求更细的观察和更慢的耐心，工资涨幅有限，但让他第一次接触到不良率、抽检标准这类数字语言，为后来的带班打下基础。</p>
+        </li>
+        <li>
+          <span class="year">2019</span>
+          <h3>带班：第一次被人叫“组长”</h3>
+          <p>管十二个人的排班和交接，比想象中难。王大虎打工记在这一年写下最多内容：谁在哪一步卡住、怎么让新人不慌、怎么向主管说清问题。</p>
+        </li>
+        <li>
+          <span class="year">2021</span>
+          <h3>跨城：从惠州到苏州</h3>
+          <p>为了更规律的班次和更清楚的加班核算规则，他带着七本笔记跨城求职。试岗两周后落定，月薪增加约三成，代价是重新适应一套新流程。</p>
+        </li>
+        <li>
+          <span class="year">2023</span>
+          <h3>稳定：带教十二个新人</h3>
+          <p>一年里带过十二个新人，留岗率超过八成。他把自己的方法写成三页纸，这份带教手册后来在车间里被复印了二十多份。</p>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <h3>转型：仓储调度员</h3>
+          <p>离开流水线，进入区域物流中心的调度岗。工作从“做”变成“排”，从手的节奏变成车的节奏。王大虎打工记在2026年冬天更新到第42回。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80" alt="王大虎打工记中整理的笔记本、排班表与计算器" width="900" height="600" loading="lazy">
+        </figure>
+        <div class="quote">
+          <h3>经验笔记：王大虎打工记的三条铁律</h3>
+          <blockquote>“第一，进厂前问清三件事：加班怎么算、休息日怎么算、离职怎么结。第二，把每一次排班和工资条留好，纸比记忆可靠。第三，学一样能被别人看见的东西，哪怕只是做一张清楚的表。”</blockquote>
+          <p style="color:#cfe6ec;font-size:.96rem;">这些规则在王大虎打工记里出现过很多次，来自被扣错的工时、被算漏的补贴，也来自一次次主动补位换来的机会。</p>
+          <footer>—— 王大虎 · 打工笔记 第七本</footer>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:2.4rem;">
+        <article class="card">
+          <span class="tag">求职技巧</span>
+          <h3>简历只写三行</h3>
+          <p>王大虎打工记里那版简历被投了四十七次。最终管用的是最朴素的三行：做过什么工位、处理过什么异常、带过几个人。招聘方看得懂，比形容词有用。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工资核算</span>
+          <h3>把算法问成句子</h3>
+          <p>不要问“加班多少钱”，要问“基数按哪个数算、平日和休息日分别几倍、月底怎样和考勤对账”。王大虎打工记把这些问法抄给过二十多个工友。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生活管理</span>
+          <h3>夜班后的两小时</h3>
+          <p>下夜班不立刻睡，先用两小时吃饭、洗漱、记当天的账和三条笔记，再睡满六小时。王大虎打工记认为，作息稳定比意志力更能撑起十年。</p>
+        </article>
+        <article class="card">
+          <span class="tag">人际关系</span>
+          <h3>不在工位上解决情绪</h3>
+          <p>带班时期最常犯的错是当场吼人。王大虎后来把冲突挪到交接之后单独说，效率反而更高。王大虎打工记记录了这一改变带来的良率提升。</p>
+        </article>
+        <article class="card">
+          <span class="tag">学习路径</span>
+          <h3>先学能立刻用的</h3>
+          <p>Excel的排序与筛选、表格的冻结窗格、简单的函数求和，这些在半周内就能用上。王大虎打工记反对上来就啃大概念，先用起来再谈体系。</p>
+        </article>
+        <article class="card">
+          <span class="tag">风险准备</span>
+          <h3>留出三个月生活费</h3>
+          <p>换城市、换岗位、遇到淡季减产，都需要缓冲。王大虎打工记要求自己账上始终有三个月基本开销，这笔钱让他敢于在2021年跨城试岗。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于王大虎打工记的常见问答</h2>
+        <p>以下问题来自读者留言中最常被问到的部分，答案都尽量具体，不做空泛表达。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">王大虎打工记是真实记录还是文学创作？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是按真实打工节奏整理的连载文本，十年时间线、岗位变化、工资区间都以记录为基础。为了让读者读得下去，部分对话和场景做了整理与还原，但关键数据、岗位名称与事件顺序保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">刚进厂的年轻人最该先看哪几回？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议从第01回和第07回开始，分别讲清入职成本与加班费核算。看完这两回，再读第14回的交接表，你会明白带班并不等于资历深，而是能把事情写成流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">跨城跳槽值不值得？王大虎打工记怎么看？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>第21回给出了判断方法：把面试请假、车票住宿、试用期折损全部算进去，再看新岗位半年后的净收入与班次稳定度。若净增不足一成，宁可在本地换岗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">带班以后工资涨幅为什么没有想象中大？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为带班增加的是责任和协调时间，而不是计件数量。王大虎打工记第28回提到，带班的价值更多体现在留岗率和异常处理速度，这些需要时间才能被主管看见，短期内通常只带来小幅度上浮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有学历，还能从流水线走到调度岗吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但路径要具体。王大虎打工记第42回的路径是：工位熟练 → 异常处理 → 交接表与排班 → 带人 → 调度。每一步都提供一个能拿得出手的产出物，比如表格、手册、留岗记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么王大虎打工记一直写细节，不写结论？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为每个人的厂区、班次和生活成本都不同，一句结论很容易误导人。细节可以被读者按自己的条件重算一遍，这也是王大虎打工记坚持记工时段、记数字的原因。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contact-title">读者来信与投稿入口</h2>
+        <p>王大虎打工记的更新，一半来自记录，一半来自读者提供的细节。如果你也在一线，欢迎把你的班次、核算方法和现场经验寄过来。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>关于这份记录</h3>
+          <p>王大虎打工记由一个长期更新的个人记录计划维护，聚焦草根职场、求职经验与一线生活。所有章回按时间顺序编排，最新更新时间为2026年12月。</p>
+          <p style="margin-top:.8rem;">联系邮箱：<a href="mailto:hello@wangdahu-dagongji.example.com">hello@wangdahu-dagongji.example.com</a></p>
+          <div class="chapter-actions">
+            <button class="mini-btn" id="copyLink">🔗 复制本页链接</button>
+            <button class="mini-btn" id="submitOpen">✉ 投稿入口</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>投稿说明</h3>
+          <p>投稿请写清四件事：所在城市与行业、岗位与班次、遇到的真实问题、你的处理方式。尽量附上可公开的数字，比如工时、良率、成本，这样对其他读者的参考价值更高。</p>
+          <p style="margin-top:.8rem;">内容一经采用，会按王大虎打工记的统一体例整理发布，并在文末标注来源说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>王大虎打工记</h4>
+        <p>一部记录普通人十年打工现场的草根职场长篇。从流水线到调度岗，把能算清的数字和能复用的方法留在这里。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">故事档案</a></li>
+          <li><a href="#chapters">打工章回</a></li>
+          <li><a href="#timeline">十年时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专区</h4>
+        <ul>
+          <li><a href="#insight">经验笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li><a href="#chapters">王大虎打工记目录</a></li>
+          <li><a href="#timeline">打工人十年时间线</a></li>
+          <li><a href="#insight">草根职场经验笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 王大虎打工记 · 草根职场记录计划</span>
+      <span>更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 目录';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 目录';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 主题筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var searchInput = document.getElementById('chapterSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat;
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchKw = (!kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.textContent = '👍 ' + n;
+      }else{
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.textContent = '👍 ' + n;
+        showToast('已点赞这篇章回');
+      }
+      btn.dataset.count = n;
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 投稿入口弹窗 */
+  var submitOpen = document.getElementById('submitOpen');
+  if(submitOpen){
+    submitOpen.addEventListener('click', function(){
+      showToast('投稿请发送至 hello@wangdahu-dagongji.example.com');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var activeId = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      if(href === activeId) a.classList.add('active');
+      else a.classList.remove('active');
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+})();
+</script>
+</body>
+</html>
